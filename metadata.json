@@ -1,0 +1,6 @@
+{
+  "name": "Entre Páginas — Un regalo para Jesús y Wes",
+  "description": "Un videojuego 2D narrativo, romántico y exploratorio donde una pequeña gatita viaja a través de un álbum de fotografías mágico para recuperar los recuerdos de Jesús y Wes antes de que regresen a casa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

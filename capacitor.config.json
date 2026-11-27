@@ -1,0 +1,8 @@
+{
+  "appId": "com.entrepaginas.jesusywes",
+  "appName": "Entre Páginas",
+  "webDir": "dist",
+  "android": {
+    "backgroundColor": "#18120f"
+  }
+}
