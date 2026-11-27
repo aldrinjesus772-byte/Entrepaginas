@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Entre Páginas</string>
+    <string name="title_dedication">Para Jesús y Wes · Un regalo interactivo</string>
+    <string name="title_synopsis">Cuando el álbum familiar cae al suelo y sus recuerdos escapan por un portal de luz, una pequeña gatita sale a buscarlos todos antes de que sus humanos vuelvan a casa.</string>
+    <string name="action_start_story">Comenzar historia</string>
+    <string name="action_continue_journey">Continuar viaje</string>
+    <string name="action_open_album">Abrir álbum</string>
+    <string name="action_restart">Empezar de nuevo</string>
+    <string name="action_pause">Pausa</string>
+    <string name="action_resume">Continuar</string>
+    <string name="action_close_album">Cerrar álbum</string>
+    <string name="action_jump">Saltar</string>
+    <string name="action_interact">Interactuar</string>
+    <string name="action_run">Correr</string>
+    <string name="action_meow">Maullar</string>
+    <string name="action_mute">Silenciar sonido</string>
+    <string name="action_unmute">Activar sonido</string>
+</resources>
